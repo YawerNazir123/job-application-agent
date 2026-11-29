@@ -1,0 +1,17 @@
+AI Engineer at TechNova Labs
+
+We are hiring an AI Engineer to join our team in Bengaluru (hybrid).
+
+Requirements:
+- Strong Python skills
+- Experience building REST APIs with FastAPI
+- Docker for containerising services
+- SQL for working with relational databases
+- PyTorch for deep learning models
+- Git for version control
+- Machine learning fundamentals
+
+Nice to have:
+- Experience with RAG systems
+
+About the role: you will build and ship AI features with the engineering team.

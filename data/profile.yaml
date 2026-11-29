@@ -1,0 +1,73 @@
+name: Yawar Nazir
+location: Pulwama, Jammu and Kashmir, India
+role_target: AI/ML Engineer
+education:
+  degree: B.Sc Artificial Intelligence and Machine Learning
+  university: Islamic University of Science and Technology
+  location: Pulwama
+  status: in progress
+skills:
+  - Python
+  - FastAPI
+  - Docker
+  - SQL
+  - MongoDB
+  - HTML
+  - CSS
+  - JavaScript
+  - PyTorch
+  - Git
+projects:
+  - name: Kashmir Birds AI
+    description: Field guide covering 745 bird species of Kashmir, Jammu and Ladakh, with local names and AI photo identification
+    technologies:
+      - Python
+      - Django
+      - ONNX
+      - HTML
+      - CSS
+      - JavaScript
+    details:
+      species: 745
+      live_site: birdsofparadise.in
+  - name: apple-scab-detector
+    description: Image classifier that tells apple scab disease apart from healthy apple leaves
+    technologies:
+      - Python
+      - PyTorch
+      - ConvNeXt-Tiny
+      - FastAPI
+      - Docker
+    details:
+      validation_accuracy_percent: 100
+      photos: 1006
+  - name: document-qa-rag
+    description: Document question answering with TF-IDF retrieval over 744 species entries, with citations
+    technologies:
+      - Python
+      - FastAPI
+      - TF-IDF
+      - Docker
+    details:
+      entries: 744
+  - name: rag-eval-harness
+    description: Reusable evaluation harness for RAG systems, with retrieval and answer metrics over a golden question set
+    technologies:
+      - Python
+      - TF-IDF
+    details:
+      recall_at_5: 0.933
+  - name: sentiment-analysis-api
+    description: Sentiment analysis API using TF-IDF and Logistic Regression
+    technologies:
+      - Python
+      - FastAPI
+      - TF-IDF
+      - Logistic Regression
+    details:
+      holdout_accuracy_percent: 99.07
+notes:
+  - Current B.Sc student; degree is in progress, not completed.
+  - No years of professional experience are stated in this profile.
+  - No salary expectation is stated in this profile.
+  - No paid certification is stated in this profile.

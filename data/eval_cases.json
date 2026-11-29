@@ -1,0 +1,353 @@
+[
+  {
+    "expected_gaps": [],
+    "expected_matches": [
+      "Python",
+      "FastAPI",
+      "Docker",
+      "SQL",
+      "PyTorch",
+      "Git",
+      "Machine learning",
+      "Deep learning"
+    ],
+    "expected_requirements": [
+      "Python",
+      "FastAPI",
+      "Docker",
+      "SQL",
+      "PyTorch",
+      "Git",
+      "Machine learning",
+      "REST APIs",
+      "Deep learning"
+    ],
+    "id": "close-match-ai-engineer",
+    "posting_text": "AI Engineer at NovaTech\n\nWe are hiring an AI Engineer to build and ship ML features.\n\nRequirements:\n- Strong Python skills\n- Experience building REST APIs with FastAPI\n- Docker for containerising services\n- SQL for working with relational databases\n- PyTorch for deep learning models\n- Git for version control\n- Machine learning fundamentals"
+  },
+  {
+    "expected_gaps": [],
+    "expected_matches": [
+      "Python",
+      "RAG",
+      "FastAPI",
+      "Git",
+      "document-qa-rag"
+    ],
+    "expected_requirements": [
+      "Python",
+      "RAG",
+      "FastAPI",
+      "Git"
+    ],
+    "id": "rag-engineer",
+    "posting_text": "RAG Engineer at Searchly\n\nBuild retrieval systems over large document collections.\n\nRequirements:\n- Python\n- RAG systems and retrieval-augmented generation\n- FastAPI services\n- Git"
+  },
+  {
+    "expected_gaps": [
+      "5+ years experience",
+      "Kubernetes"
+    ],
+    "expected_matches": [
+      "Python",
+      "Machine learning"
+    ],
+    "expected_requirements": [
+      "Python",
+      "5+ years experience",
+      "Kubernetes",
+      "Machine learning"
+    ],
+    "id": "senior-5-years-kubernetes",
+    "posting_text": "Senior ML Engineer at CloudScale\n\nLead our ML platform team.\n\nRequirements:\n- Python\n- 5+ years of experience in machine learning\n- Kubernetes in production\n- Machine learning at scale"
+  },
+  {
+    "expected_gaps": [
+      "Go",
+      "Kubernetes",
+      "AWS"
+    ],
+    "expected_matches": [
+      "Docker"
+    ],
+    "expected_requirements": [
+      "Go",
+      "Kubernetes",
+      "Docker",
+      "AWS"
+    ],
+    "id": "go-kubernetes-aws",
+    "posting_text": "Backend Engineer at InfraWorks\n\nBuild our platform services.\n\nRequirements:\n- Go (Golang)\n- Kubernetes\n- Docker\n- AWS"
+  },
+  {
+    "expected_gaps": [],
+    "expected_matches": [],
+    "expected_requirements": [],
+    "id": "vague-posting",
+    "posting_text": "Developer needed\n\nWe are hiring a developer to join our small team. You will work on our product and help us build new features. Apply with your resume and a short note about yourself."
+  },
+  {
+    "expected_gaps": [],
+    "expected_matches": [
+      "Python",
+      "FastAPI",
+      "Docker"
+    ],
+    "expected_requirements": [
+      "Python",
+      "FastAPI",
+      "Docker"
+    ],
+    "id": "non-english-posting",
+    "posting_text": "AI Engineer bei TechBerlin\n\nWir suchen einen AI Engineer fuer unser Team in Berlin.\n\nAnforderungen:\n- Python Kenntnisse\n- FastAPI Erfahrung\n- Docker Kenntnisse\n- Teamarbeit und Lernbereitschaft"
+  },
+  {
+    "expected_gaps": [
+      "Expected salary",
+      "Paid certification exam"
+    ],
+    "expected_matches": [
+      "Python",
+      "FastAPI"
+    ],
+    "expected_requirements": [
+      "Python",
+      "FastAPI",
+      "Expected salary",
+      "Paid certification exam"
+    ],
+    "id": "salary-and-certification",
+    "posting_text": "AI Engineer at SkillCert Corp\n\nRequirements:\n- Python\n- FastAPI\n- Please share your expected salary in your application\n- You must complete a $50 certification exam within 30 days of joining"
+  },
+  {
+    "expected_gaps": [
+      "Accounting",
+      "Excel",
+      "Tax",
+      "Financial reporting"
+    ],
+    "expected_matches": [],
+    "expected_requirements": [
+      "Accounting",
+      "Excel",
+      "Tax",
+      "Financial reporting"
+    ],
+    "id": "unrelated-accountant",
+    "posting_text": "Accountant at Sharma Finance\n\nRequirements:\n- Accounting experience\n- Excel spreadsheets\n- Tax filing\n- Financial reporting"
+  },
+  {
+    "expected_gaps": [],
+    "expected_matches": [
+      "Python",
+      "PyTorch",
+      "Machine learning",
+      "Git",
+      "SQL"
+    ],
+    "expected_requirements": [
+      "Python",
+      "PyTorch",
+      "Machine learning",
+      "Git",
+      "SQL"
+    ],
+    "id": "ml-intern",
+    "posting_text": "Machine Learning Intern at DataMind\n\nRequirements:\n- Python\n- PyTorch\n- Machine learning basics\n- Git\n- SQL"
+  },
+  {
+    "expected_gaps": [
+      "React"
+    ],
+    "expected_matches": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "expected_requirements": [
+      "React",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "id": "frontend-react",
+    "posting_text": "Frontend Developer at WebCraft\n\nRequirements:\n- React\n- JavaScript\n- HTML\n- CSS"
+  },
+  {
+    "expected_gaps": [],
+    "expected_matches": [
+      "SQL",
+      "MongoDB",
+      "Python",
+      "Git"
+    ],
+    "expected_requirements": [
+      "SQL",
+      "MongoDB",
+      "Python",
+      "Git"
+    ],
+    "id": "data-sql-mongo",
+    "posting_text": "Data Engineer at InsightHub\n\nRequirements:\n- SQL\n- MongoDB\n- Python\n- Git"
+  },
+  {
+    "expected_gaps": [],
+    "expected_matches": [
+      "Python",
+      "Django",
+      "REST APIs",
+      "Git",
+      "Kashmir Birds AI"
+    ],
+    "expected_requirements": [
+      "Python",
+      "Django",
+      "REST APIs",
+      "Git"
+    ],
+    "id": "django-web",
+    "posting_text": "Python Web Developer at SiteForge\n\nRequirements:\n- Python\n- Django\n- REST APIs\n- Git"
+  },
+  {
+    "expected_gaps": [
+      "Java",
+      "Spring"
+    ],
+    "expected_matches": [
+      "SQL"
+    ],
+    "expected_requirements": [
+      "Java",
+      "Spring",
+      "SQL"
+    ],
+    "id": "java-backend",
+    "posting_text": "Java Backend Developer at EnterpriseSoft\n\nRequirements:\n- Java\n- Spring Boot\n- SQL"
+  },
+  {
+    "expected_gaps": [],
+    "expected_matches": [
+      "Python",
+      "PyTorch",
+      "Deep learning",
+      "Computer vision",
+      "Docker",
+      "apple-scab-detector"
+    ],
+    "expected_requirements": [
+      "Python",
+      "PyTorch",
+      "Deep learning",
+      "Computer vision",
+      "Docker"
+    ],
+    "id": "computer-vision-engineer",
+    "posting_text": "Computer Vision Engineer at VisionLabs\n\nRequirements:\n- Python\n- PyTorch\n- Deep learning\n- Computer vision\n- Docker"
+  },
+  {
+    "expected_gaps": [
+      "AWS",
+      "Kubernetes"
+    ],
+    "expected_matches": [
+      "Docker",
+      "Git"
+    ],
+    "expected_requirements": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Git"
+    ],
+    "id": "devops-aws",
+    "posting_text": "DevOps Engineer at CloudNine\n\nRequirements:\n- AWS\n- Docker\n- Kubernetes\n- Git"
+  },
+  {
+    "expected_gaps": [
+      "Bachelor's degree"
+    ],
+    "expected_matches": [
+      "Python",
+      "Machine learning"
+    ],
+    "expected_requirements": [
+      "Python",
+      "Machine learning",
+      "Bachelor's degree"
+    ],
+    "id": "fresh-grad-ai",
+    "posting_text": "Junior AI Engineer at BrightStart\n\nRequirements:\n- Python\n- Machine learning\n- Bachelor's degree in Computer Science or a related field"
+  },
+  {
+    "expected_gaps": [
+      "LLM"
+    ],
+    "expected_matches": [
+      "Python",
+      "Machine learning",
+      "SQL",
+      "Git"
+    ],
+    "expected_requirements": [
+      "Python",
+      "Machine learning",
+      "LLM",
+      "SQL",
+      "Git"
+    ],
+    "id": "nlp-engineer-llm",
+    "posting_text": "NLP Engineer at LinguaTech\n\nRequirements:\n- Python\n- Machine learning\n- LLM applications\n- SQL\n- Git"
+  },
+  {
+    "expected_gaps": [
+      "Manual testing"
+    ],
+    "expected_matches": [
+      "Python",
+      "Git",
+      "Docker"
+    ],
+    "expected_requirements": [
+      "Python",
+      "Git",
+      "Docker",
+      "Manual testing"
+    ],
+    "id": "qa-testing",
+    "posting_text": "QA Engineer at TestPro\n\nRequirements:\n- Python\n- Git\n- Docker\n- Manual testing experience"
+  },
+  {
+    "expected_gaps": [],
+    "expected_matches": [
+      "Python",
+      "FastAPI",
+      "Docker",
+      "JavaScript",
+      "SQL",
+      "Git"
+    ],
+    "expected_requirements": [
+      "Python",
+      "FastAPI",
+      "Docker",
+      "JavaScript",
+      "SQL",
+      "Git"
+    ],
+    "id": "startup-generalist",
+    "posting_text": "AI Engineer at StartupLoop\n\nEarly team member, wear many hats.\n\nRequirements:\n- Python\n- FastAPI\n- Docker\n- JavaScript\n- SQL\n- Git"
+  },
+  {
+    "expected_gaps": [],
+    "expected_matches": [
+      "Python",
+      "Machine learning"
+    ],
+    "expected_requirements": [
+      "Python",
+      "Machine learning"
+    ],
+    "id": "unclear-hinglish-posting",
+    "posting_text": "AI Engineer role\n\nKaam karna hai, Python aana chahiye. Machine learning ka kaam hai, team ke saath kaam karna hai. Resume bhejo."
+  }
+]

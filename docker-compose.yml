@@ -1,0 +1,14 @@
+services:
+  job-application-agent:
+    build: .
+    volumes:
+      - ./results:/app/results
+    environment:
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY:-}
+    command:
+      - --posting
+      - examples/sample-posting.txt
+      - --llm
+      - mock
+      - --out
+      - results/out.json

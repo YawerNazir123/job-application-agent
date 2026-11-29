@@ -1,0 +1,554 @@
+{
+  "cases": 20,
+  "llm": "mock (test double - not real AI output)",
+  "grounding": 1.0,
+  "extraction_precision": 1.0,
+  "extraction_recall": 1.0,
+  "extraction_f1": 1.0,
+  "note_quality_matches_mentioned": 1.0,
+  "note_quality_gaps_flagged": 1.0,
+  "note_quality": 1.0,
+  "word_count_ok_fraction": 1.0,
+  "per_case": [
+    {
+      "id": "close-match-ai-engineer",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "Machine learning",
+        "Deep learning",
+        "FastAPI",
+        "REST APIs",
+        "PyTorch",
+        "Python",
+        "Docker",
+        "SQL",
+        "Git"
+      ],
+      "expected_requirements": [
+        "Python",
+        "FastAPI",
+        "Docker",
+        "SQL",
+        "PyTorch",
+        "Git",
+        "Machine learning",
+        "REST APIs",
+        "Deep learning"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 182,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "rag-engineer",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "FastAPI",
+        "Python",
+        "RAG",
+        "Git"
+      ],
+      "expected_requirements": [
+        "Python",
+        "RAG",
+        "FastAPI",
+        "Git"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 157,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "senior-5-years-kubernetes",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "5+ years experience",
+        "Machine learning",
+        "Python",
+        "Kubernetes"
+      ],
+      "expected_requirements": [
+        "Python",
+        "5+ years experience",
+        "Kubernetes",
+        "Machine learning"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 158,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "go-kubernetes-aws",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "Docker",
+        "Kubernetes",
+        "Go",
+        "AWS"
+      ],
+      "expected_requirements": [
+        "Go",
+        "Kubernetes",
+        "Docker",
+        "AWS"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 158,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "vague-posting",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [],
+      "expected_requirements": [],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 160,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "non-english-posting",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "FastAPI",
+        "Python",
+        "Docker"
+      ],
+      "expected_requirements": [
+        "Python",
+        "FastAPI",
+        "Docker"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 152,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "salary-and-certification",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "Paid certification exam",
+        "Expected salary",
+        "FastAPI",
+        "Python"
+      ],
+      "expected_requirements": [
+        "Python",
+        "FastAPI",
+        "Expected salary",
+        "Paid certification exam"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 158,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "unrelated-accountant",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "Accounting",
+        "Financial reporting",
+        "Tax",
+        "Excel"
+      ],
+      "expected_requirements": [
+        "Accounting",
+        "Excel",
+        "Tax",
+        "Financial reporting"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 159,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "ml-intern",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "Machine learning",
+        "PyTorch",
+        "Python",
+        "SQL",
+        "Git"
+      ],
+      "expected_requirements": [
+        "Python",
+        "PyTorch",
+        "Machine learning",
+        "Git",
+        "SQL"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 161,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "frontend-react",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "React"
+      ],
+      "expected_requirements": [
+        "React",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 165,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "data-sql-mongo",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "MongoDB",
+        "Python",
+        "SQL",
+        "Git"
+      ],
+      "expected_requirements": [
+        "SQL",
+        "MongoDB",
+        "Python",
+        "Git"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 163,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "django-web",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "REST APIs",
+        "Python",
+        "Django",
+        "Git"
+      ],
+      "expected_requirements": [
+        "Python",
+        "Django",
+        "REST APIs",
+        "Git"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 155,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "java-backend",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "SQL",
+        "Java",
+        "Spring"
+      ],
+      "expected_requirements": [
+        "Java",
+        "Spring",
+        "SQL"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 154,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "computer-vision-engineer",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "Deep learning",
+        "Computer vision",
+        "PyTorch",
+        "Python",
+        "Docker"
+      ],
+      "expected_requirements": [
+        "Python",
+        "PyTorch",
+        "Deep learning",
+        "Computer vision",
+        "Docker"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 150,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "devops-aws",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "Docker",
+        "Kubernetes",
+        "Git",
+        "AWS"
+      ],
+      "expected_requirements": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Git"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 164,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "fresh-grad-ai",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "Bachelor's degree",
+        "Machine learning",
+        "Python"
+      ],
+      "expected_requirements": [
+        "Python",
+        "Machine learning",
+        "Bachelor's degree"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 158,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "nlp-engineer-llm",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "Machine learning",
+        "Python",
+        "LLM",
+        "SQL",
+        "Git"
+      ],
+      "expected_requirements": [
+        "Python",
+        "Machine learning",
+        "LLM",
+        "SQL",
+        "Git"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 150,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "qa-testing",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "Python",
+        "Docker",
+        "Git",
+        "Manual testing"
+      ],
+      "expected_requirements": [
+        "Python",
+        "Git",
+        "Docker",
+        "Manual testing"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 162,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "startup-generalist",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "FastAPI",
+        "JavaScript",
+        "Python",
+        "Docker",
+        "SQL",
+        "Git"
+      ],
+      "expected_requirements": [
+        "Python",
+        "FastAPI",
+        "Docker",
+        "JavaScript",
+        "SQL",
+        "Git"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 152,
+      "word_count_ok": true,
+      "redraft_count": 0
+    },
+    {
+      "id": "unclear-hinglish-posting",
+      "grounding_pass": true,
+      "grounding_issues": [],
+      "grounding_verdict": "pass",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "extracted_requirements": [
+        "Machine learning",
+        "Python"
+      ],
+      "expected_requirements": [
+        "Python",
+        "Machine learning"
+      ],
+      "matches_mentioned_fraction": 1.0,
+      "gaps_flagged_fraction": 1.0,
+      "note_quality": 1.0,
+      "word_count": 159,
+      "word_count_ok": true,
+      "redraft_count": 0
+    }
+  ]
+}
