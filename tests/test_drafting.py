@@ -131,6 +131,52 @@ def test_grounding_passes_on_verified_numbers():
     assert verdict == "pass"
 
 
+def test_grounding_fails_on_cplusplus_claim():
+    # Regression: the old pattern r"\bc\+\+\b" never matched "C++"
+    # followed by a space or a full stop, because "+" is not a word
+    # character, so there is no word boundary after it and the claim
+    # passed grounding.
+    for note in (
+        "I have built production systems in C++ and Python.",
+        "My main language is C++.",
+    ):
+        verdict, issues = check_draft_grounding(note, PROFILE)
+        assert verdict == "fail", note
+        assert any("c++" in issue for issue in issues), note
+
+
+def test_grounding_fails_on_spelling_variants_of_forbidden_terms():
+    # The same invented claim must fail however it is spelled: joined,
+    # spaced or dotted forms of a forbidden skill or degree.
+    notes = [
+        "I build APIs with NodeJS.",
+        "I build services with SpringBoot.",
+        "I train models with Tensor Flow.",
+        "I build front ends with ReactJS and VueJS.",
+        "I hold a B Tech degree.",
+        "I hold an M Sc degree.",
+        "I hold a Ph D.",
+        "I hold an M.B.A.",
+        "I hold a master degree in computer science.",
+    ]
+    for note in notes:
+        verdict, issues = check_draft_grounding(note, PROFILE)
+        assert verdict == "fail", note
+        assert issues, note
+
+
+def test_grounding_still_passes_on_profile_terms_near_the_patterns():
+    # Tightening the variants must not flag real profile facts:
+    # JavaScript is not Java, and the in-progress B.Sc is not an M.Sc.
+    note = (
+        "I am a B.Sc Artificial Intelligence and Machine Learning student "
+        "at IUST Pulwama, and I build with Python and JavaScript."
+    )
+    verdict, issues = check_draft_grounding(note, PROFILE)
+    assert verdict == "pass"
+    assert issues == []
+
+
 def test_draft_labels_mock_llm():
     result, _, _ = _draft_for(CLOSE_POSTING)
     assert "test double" in result["llm_used"]

@@ -25,37 +25,40 @@ FILLER_SENTENCES = [
 
 # Claims that are never in the profile. If any appears in a draft, the
 # draft fails grounding. Word boundaries keep JavaScript safe from the
-# Java pattern, and "go" only matches the standalone word.
+# Java pattern, and "go" only matches the standalone word. Common
+# spelling variants are covered too, so a claim cannot slip through by
+# writing "NodeJS" instead of "Node.js", "B Tech" instead of "B.Tech",
+# or "Tensor Flow" instead of "TensorFlow". The C++ pattern has no
+# trailing word boundary on purpose: "+" is not a word character, so
+# r"\bc\+\+\b" never matches "C++" followed by a space or full stop.
 FORBIDDEN_PATTERNS = [
     r"kubernetes",
     r"\bk8s\b",
     r"golang",
     r"\bgo\b",
     r"\bjava\b",
-    r"spring boot",
-    r"\breact\b",
+    r"\bspring\s?boot",
+    r"\breact(?:\.?js)?\b",
     r"angular",
-    r"\bvue\b",
+    r"\bvue(?:\.?js)?\b",
     r"\baws\b",
     r"azure",
     r"\bgcp\b",
     r"\brust\b",
-    r"tensorflow",
+    r"\btensor\s?flow",
     r"keras",
-    r"\bc\+\+\b",
+    r"\bc\+\+",
     r"scala",
     r"kotlin",
     r"typescript",
-    r"node\.js",
+    r"\bnode\.?\s?js\b",
     r"flutter",
-    r"b\.tech",
-    r"\bbtech\b",
-    r"m\.sc",
-    r"\bmsc\b",
-    r"\bphd\b",
-    r"\bmba\b",
+    r"\bb\.?\s?tech\b",
+    r"\bm\.?\s?sc\b",
+    r"\bph\.?\s?d\b",
+    r"\bm\.?b\.?a\.?\b",
     r"graduated",
-    r"master'?s degree",
+    r"master(?:'s|s)?\s+degree",
     r"years of experience",
     r"\d+\+?\s*years",
     r"worked at",
