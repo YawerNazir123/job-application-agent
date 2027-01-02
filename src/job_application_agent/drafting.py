@@ -28,9 +28,14 @@ FILLER_SENTENCES = [
 # Java pattern, and "go" only matches the standalone word. Common
 # spelling variants are covered too, so a claim cannot slip through by
 # writing "NodeJS" instead of "Node.js", "B Tech" instead of "B.Tech",
-# or "Tensor Flow" instead of "TensorFlow". The C++ pattern has no
-# trailing word boundary on purpose: "+" is not a word character, so
-# r"\bc\+\+\b" never matches "C++" followed by a space or full stop.
+# or "Tensor Flow" instead of "TensorFlow". Hyphenated and
+# typographic variants are normalised before matching in
+# check_draft_grounding, so "Spring-Boot", "B-Tech" and a curly
+# apostrophe in the master's degree phrase cannot slip through
+# either, and dotted degree abbreviations allow a dot after each
+# letter ("P.H.D."). The C++ pattern has no trailing word boundary
+# on purpose: "+" is not a word character, so r"\bc\+\+\b" never
+# matches "C++" followed by a space or full stop.
 FORBIDDEN_PATTERNS = [
     r"kubernetes",
     r"\bk8s\b",
@@ -54,9 +59,9 @@ FORBIDDEN_PATTERNS = [
     r"\bnode\.?\s?js\b",
     r"flutter",
     r"\bb\.?\s?tech\b",
-    r"\bm\.?\s?sc\b",
-    r"\bph\.?\s?d\b",
-    r"\bm\.?b\.?a\.?\b",
+    r"\bm\.?\s?s\.?\s?c\.?\b",
+    r"\bp\.?\s?h\.?\s?d\.?\b",
+    r"\bm\.?\s?b\.?\s?a\.?\b",
     r"graduated",
     r"master(?:'s|s)?\s+degree",
     r"years of experience",
@@ -114,6 +119,23 @@ def build_prompt(posting: Posting, matches: list[MatchResult]) -> str:
     return "\n".join(lines)
 
 
+def _normalise_for_grounding(text: str) -> str:
+    """Lowercase and fold typographic variants for forbidden matching.
+
+    Curly apostrophes become straight ones and hyphen, dash or
+    underscore separators become spaces, so a curly apostrophe in
+    the master's degree phrase and "Spring-Boot" match the same
+    patterns as their plain spellings. Real hyphenated profile
+    terms such as "apple-scab-detector" and "hands-on" contain no
+    forbidden term either way, so they still pass.
+    """
+    folded = text.lower().translate(
+        {0x2018: "'", 0x2019: "'", 0x02BC: "'", 0x2032: "'"}
+    )
+    folded = re.sub(r"[-_\u2010-\u2015]", " ", folded)
+    return re.sub(r"\s+", " ", folded)
+
+
 def check_draft_grounding(
     note: str, profile: Profile, role_title: str | None = None
 ) -> tuple[str, list[str]]:
@@ -131,9 +153,11 @@ def check_draft_grounding(
     whole note, unmodified.
     """
     issues: list[str] = []
-    checked = note.lower()
-    if role_title and role_title.strip().lower() != "not stated":
-        checked = checked.replace(role_title.strip().lower(), " ")
+    checked = _normalise_for_grounding(note)
+    if role_title:
+        role = _normalise_for_grounding(role_title).strip()
+        if role and role != "not stated":
+            checked = checked.replace(role, " ")
     for pattern in FORBIDDEN_PATTERNS:
         match = re.search(pattern, checked)
         if match:

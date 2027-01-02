@@ -177,6 +177,65 @@ def test_grounding_still_passes_on_profile_terms_near_the_patterns():
     assert issues == []
 
 
+def test_grounding_fails_on_hyphenated_forbidden_terms():
+    # Regression: hyphenated spellings used to pass grounding,
+    # because the patterns only allowed a space or nothing between
+    # the parts of a forbidden skill or degree.
+    notes = [
+        "I build services with Spring-Boot.",
+        "I train models with Tensor-Flow.",
+        "I build APIs with Node-JS.",
+        "I hold a B-Tech degree.",
+        "I hold an M-Sc degree.",
+        "I hold an M-B-A.",
+        "I hold a master-degree.",
+        "I build services with Spring_Boot.",
+    ]
+    for note in notes:
+        verdict, issues = check_draft_grounding(note, PROFILE)
+        assert verdict == "fail", note
+        assert issues, note
+
+
+def test_grounding_fails_on_dotted_degrees_and_curly_apostrophe():
+    # Regression: a dot after every letter ("P.H.D.") and a curly
+    # apostrophe in the master's degree phrase used to pass.
+    notes = [
+        "I hold a P.H.D.",
+        "I hold an M.S.C.",
+        "I hold a master’s degree.",
+        "I hold a master’s-degree.",
+    ]
+    for note in notes:
+        verdict, issues = check_draft_grounding(note, PROFILE)
+        assert verdict == "fail", note
+        assert issues, note
+
+
+def test_grounding_still_passes_on_hyphenated_profile_terms():
+    # Normalising hyphens must not flag real profile facts, and a
+    # hyphenated role title is still stripped before matching:
+    # JavaScript is not Java, and the in-progress B.Sc is not an
+    # M.Sc.
+    note = (
+        "I am a B.Sc student at IUST Pulwama working on "
+        "apple-scab-detector, a hands-on project built with Python "
+        "and JavaScript, and I am looking for a full-time role."
+    )
+    verdict, issues = check_draft_grounding(note, PROFILE)
+    assert verdict == "pass"
+    assert issues == []
+    role_note = (
+        "I am applying for the Spring-Boot Developer role. "
+        "I am a B.Sc student at IUST Pulwama."
+    )
+    verdict, issues = check_draft_grounding(
+        role_note, PROFILE, role_title="Spring-Boot Developer"
+    )
+    assert verdict == "pass"
+    assert issues == []
+
+
 def test_draft_labels_mock_llm():
     result, _, _ = _draft_for(CLOSE_POSTING)
     assert "test double" in result["llm_used"]
